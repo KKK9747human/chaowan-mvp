@@ -10,7 +10,7 @@
     "planSource": "E:/code/chaowan-mvp/docs（方案一六主线细化，2026-12-10）"
   },
   "asOf": "2026-12-10T13:00:18.534Z",
-  "hash": "sha256:0658d451f5c5d3445adf2a64c2bdb678d1ceecd010d76490730fb1bb617d8ccd",
+  "hash": "sha256:a81b4905980b51a2bd8782df053bf332864ef4309189b56c7c7110cae8763b6b",
   "identity": null,
   "stats": {
     "nodes": 17,
@@ -255,7 +255,7 @@
     },
     {
       "id": "P2b",
-      "title": "后处理脚本骨架(修件/抽壳/排版)",
+      "title": "后处理脚本骨架(修件/抽壳/排版)+demo管线",
       "owner": "A",
       "ownerName": "技术组(建模+脚本)",
       "state": "blocked",
@@ -270,9 +270,10 @@
       "blockedBy": [
         "P2a"
       ],
-      "acceptance": "脚本接口与流程可用，能处理真实网格样本",
+      "acceptance": "demo 端到端可跑(热梗→图片→3D→涂色→打印)，产物 output/index.html 可验收",
       "files": [
-        "scripts/postprocess/README.md"
+        "scripts/postprocess/README.md",
+        "scripts/pipeline/"
       ],
       "verify": null,
       "env": null,
