@@ -1,7 +1,7 @@
 # 方案一 · AI建模 × 光固化 × 手涂潮玩
 
 > 小而美主理人手作限量潮玩｜5–10cm 微缩｜每周 48h 限量预售｜定价 150–500 元
-> 项目管理：pm-audit（项目 id `chaowan`）｜状态：框架 + 六主线细化完成，待 GitHub 链路
+> 项目管理：pm-audit（项目 id `chaowan`）｜仓库：https://github.com/KKK9747human/chaowan-mvp ｜状态：**已开工，GitHub 链路打通**
 
 ## 文档地图
 
@@ -23,17 +23,18 @@
 - **工作台**：`cd E:/code/pm-audit && npm start` → http://127.0.0.1:7317
 - **本地校验脚本**：`node scripts/dag-check.mjs "E:/code/pm-audit/projects/chaowan/plan.json"`
 
-## 当前唯一卡点
+## 当前状态（2026-12-10 已打通）
 
-`gh` 凭据失效（keyring token invalid）。恢复步骤（需本人操作）：
+- 公开仓库：https://github.com/KKK9747human/chaowan-mvp（main，含 `.pm/chaowan/` 数据包）
+- pm-audit 已接入真实仓库：`doctor chaowan` 全绿，17 节点 + 关键路径 15 人日
+- agent 简报与 `AGENT.md` 已写回远端，可直接让 agent 按节点开工
+
+## 日常操作
 
 ```sh
-gh auth login        # 浏览器登录 KKK9747human
+cd E:/code/pm-audit
+node bin/pmctl.mjs audit chaowan     # 拉最新 GitHub 证据，刷新节点状态
+node bin/pmctl.mjs onboard chaowan   # 生成 agent 接入提示词
+node bin/pmctl.mjs sync chaowan      # 队友从远端 .pm/ 读最新版
+npm start                            # 工作台 http://127.0.0.1:7317
 ```
-
-登录后：
-1. 建公开仓库（可用 pm-audit 工作台「立项页 → 创建 GitHub 仓库」，或 `gh repo create KKK9747human/chaowan --public`）；
-2. 把 `projects/chaowan/project.json` 的 `repo` 填上，跑 `node bin/pmctl.mjs audit chaowan` 拉首次证据；
-3. 之后节点状态由 GitHub 提交/PR 自动算进度。
-
-> 在 gh 恢复前，方案一的**本地计划、审计视图、agent 接入提示词**均已可用，不影响开工。
