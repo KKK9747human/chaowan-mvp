@@ -1,0 +1,6 @@
+﻿part,role,hex,paint,order,minutes
+base,base,#EDE6DA,田宫 XF-2 白,1,3
+body,main,#F2C14E,田宫 X-4 黄,2,8
+head,main,#F2C14E,田宫 X-4 黄,3,10
+ear_left,accent,#E8876B,田宫 X-27 透明红(调橘),4,3
+ear_right,accent,#E8876B,田宫 X-27 透明红(调橘),5,3

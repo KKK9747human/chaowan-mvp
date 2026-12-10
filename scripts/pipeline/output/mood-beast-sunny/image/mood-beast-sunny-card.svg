@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="280" viewBox="0 0 200 260" font-family="sans-serif">
+  <rect width="200" height="260" fill="#1b1f27"/>
+  <text x="100" y="22" fill="#c9d1d9" font-size="13" text-anchor="middle">情绪小兽·元气崽</text>
+  <polygon points="70,80 58,34 86,62" fill="#F2C14E"/>
+  <polygon points="130,80 142,34 114,62" fill="#F2C14E"/>
+  <rect x="52" y="212" width="96" height="20" rx="6" fill="#EDE6DA"/>
+  <ellipse cx="100" cy="176" rx="40" ry="34" fill="#F2C14E"/>
+  <circle cx="100" cy="112" r="46" fill="#F2C14E"/>
+  <path d="M70 120 q10 -12 20 0" stroke="#3A3F4B" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M110 120 q10 -12 20 0" stroke="#3A3F4B" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="72" cy="132" r="8" fill="#E8876B" opacity="0.75"/>
+  <circle cx="128" cy="132" r="8" fill="#E8876B" opacity="0.75"/>
+  <path d="M92 142 q8 8 16 0" stroke="#3A3F4B" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="70" y="196" width="60" height="16" rx="4" fill="#EDE6DA" opacity="0.9"/>
+  <text x="100" y="252" fill="#8b949e" font-size="9" text-anchor="middle">8cm · 光固化 · 手涂</text>
+</svg>

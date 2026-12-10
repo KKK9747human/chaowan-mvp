@@ -1,0 +1,75 @@
+{
+  "char": "mood-beast-tired",
+  "bed_mm": [
+    120.0,
+    68.0
+  ],
+  "layer_mm": 0.05,
+  "exposure_s": 2.4,
+  "base_layers": 4,
+  "parts": [
+    {
+      "part": "head",
+      "x_mm": 6.0,
+      "y_mm": 6.0,
+      "w_mm": 47.4,
+      "d_mm": 47.4,
+      "h_mm": 43.6,
+      "layers": 873,
+      "supports": 6,
+      "print_min": 35.4,
+      "post_min": 20
+    },
+    {
+      "part": "body",
+      "x_mm": 59.4,
+      "y_mm": 6.0,
+      "w_mm": 53.3,
+      "d_mm": 53.3,
+      "h_mm": 53.3,
+      "layers": 1067,
+      "supports": 8,
+      "print_min": 43.2,
+      "post_min": 20
+    },
+    {
+      "part": "ear_left",
+      "x_mm": 6.0,
+      "y_mm": 65.3,
+      "w_mm": 13.3,
+      "d_mm": 13.3,
+      "h_mm": 10.4,
+      "layers": 208,
+      "supports": 1,
+      "print_min": 8.8,
+      "post_min": 20
+    },
+    {
+      "part": "ear_right",
+      "x_mm": 25.3,
+      "y_mm": 65.3,
+      "w_mm": 13.3,
+      "d_mm": 13.3,
+      "h_mm": 10.4,
+      "layers": 208,
+      "supports": 1,
+      "print_min": 8.8,
+      "post_min": 20
+    },
+    {
+      "part": "base",
+      "x_mm": 44.7,
+      "y_mm": 65.3,
+      "w_mm": 59.3,
+      "d_mm": 59.3,
+      "h_mm": 5.9,
+      "layers": 119,
+      "supports": 9,
+      "print_min": 5.2,
+      "post_min": 20
+    }
+  ],
+  "wall_clock_min": 43.2,
+  "total_print_min": 101.4,
+  "post_min": 20
+}

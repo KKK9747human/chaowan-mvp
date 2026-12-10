@@ -1,0 +1,6 @@
+﻿part,role,hex,paint,order,minutes
+base,base,#EDE6DA,田宫 XF-2 白,1,3
+body,main,#7C8DA6,田宫 XF-54 暗灰蓝,2,8
+head,main,#7C8DA6,田宫 XF-54 暗灰蓝,3,10
+ear_left,accent,#E8B4A0,田宫 X-28 木本棕(调肤),4,3
+ear_right,accent,#E8B4A0,田宫 X-28 木本棕(调肤),5,3

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384.0" height="261.6" viewBox="0 0 384.0 261.6" font-family="sans-serif">
+  <rect width="384.0" height="261.6" fill="#1b1f27"/>
+  <text x="10" y="16" fill="#c9d1d9" font-size="10">打印床排版 120.0×68.0mm · 层厚0.05mm · 曝光2.4s</text>
+  <g transform="translate(10,24) scale(3.2)">
+  <rect x="0" y="0" width="120.0" height="68.0" fill="#0d1117" stroke="#30363d"/>
+  <rect x="6.0" y="6.0" width="47.4" height="47.4" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="8.0" y="16.0" fill="#c9d1d9" font-size="6">head</text>
+  <circle cx="29.7" cy="29.7" r="1.2" fill="#f85149"/>
+  <rect x="59.4" y="6.0" width="53.3" height="53.3" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="61.4" y="16.0" fill="#c9d1d9" font-size="6">body</text>
+  <circle cx="86.05" cy="32.65" r="1.2" fill="#f85149"/>
+  <rect x="6.0" y="65.3" width="13.3" height="13.3" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="8.0" y="75.3" fill="#c9d1d9" font-size="6">ear_left</text>
+  <circle cx="12.65" cy="71.95" r="1.2" fill="#f85149"/>
+  <rect x="25.3" y="65.3" width="13.3" height="13.3" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="27.3" y="75.3" fill="#c9d1d9" font-size="6">ear_right</text>
+  <circle cx="31.950000000000003" cy="71.95" r="1.2" fill="#f85149"/>
+  <rect x="44.7" y="65.3" width="59.3" height="59.3" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="46.7" y="75.3" fill="#c9d1d9" font-size="6">base</text>
+  <circle cx="74.35" cy="94.94999999999999" r="1.2" fill="#f85149"/>
+  </g>
+  <text x="10" y="257.6" fill="#8b949e" font-size="8">红点=支撑中心 · 墙钟打印 43.2min + 后处理 20min</text>
+</svg>

@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<title>方案一 · 生产线 demo</title>
+<style>
+ body{background:#0d1117;color:#c9d1d9;font:14px/1.6 -apple-system,"Segoe UI",sans-serif;margin:0;padding:32px}
+ h1{font-size:20px;border-bottom:1px solid #30363d;padding-bottom:12px}
+ h2{font-size:15px;margin-top:28px} .mood{color:#8b949e;font-weight:400;font-size:12px}
+ .row{display:flex;gap:16px;flex-wrap:wrap} figure{margin:0} figcaption{color:#8b949e;font-size:12px;margin-bottom:4px}
+ img{background:#161b22;border:1px solid #30363d;border-radius:6px;max-width:280px;height:auto;display:block}
+ table{border-collapse:collapse;margin-top:12px;font-size:12px} td,th{border:1px solid #30363d;padding:4px 10px;text-align:left}
+ th{background:#161b22} a{color:#58a6ff} .meta{color:#8b949e;font-size:12px;margin-bottom:8px}
+</style></head><body>
+<h1>方案一 · 生产线 demo <span class="meta">热梗 → 图片 → 3D → 涂色 → 灰模打印</span></h1>
+<p class="meta">生成时间 2026-12-10T21:32:14｜商业工具为 mock，接口见 providers/base.py</p>
+
+  <section>
+    <h2>情绪小兽·疲惫崽 <span class="mood">疲惫 / 打工人</span></h2>
+    <div class="row">
+      <figure><figcaption>图片资产 · 立牌</figcaption><img src="mood-beast-tired/image/mood-beast-tired-card.svg"/></figure>
+      <figure><figcaption>涂色规划 · 分件配色</figcaption><img src="mood-beast-tired/paint/mood-beast-tired-parts.svg"/></figure>
+      <figure><figcaption>灰模打印 · 床排版</figcaption><img src="mood-beast-tired/print/mood-beast-tired-bed.svg"/></figure>
+    </div>
+    <table>
+      <tr><th>阶段</th><th>产物</th><th>关键指标</th></tr>
+      <tr><td>S1 简报</td><td><a href="mood-beast-tired/brief/mood-beast-tired.md">mood-beast-tired.md</a></td><td>文生图提示词已生成</td></tr>
+      <tr><td>S2 图片</td><td>mood-beast-tired/image/mood-beast-tired-prompt.txt</td><td>热梗已自有化</td></tr>
+      <tr><td>S3 模型</td><td>mood-beast-tired/model/mood-beast-tired-whole.stl</td><td>整件+5分件 STL，高度80mm</td></tr>
+      <tr><td>S4 涂色</td><td>mood-beast-tired/paint/mood-beast-tired-paintplan.csv</td><td>涂装工时 27min/只</td></tr>
+      <tr><td>S5 打印</td><td>mood-beast-tired/print/mood-beast-tired-printplan.json</td><td>墙钟打印 43.2min + 后处理 20min</td></tr>
+    </table>
+  </section>
+  <section>
+    <h2>情绪小兽·元气崽 <span class="mood">元气 / 早安</span></h2>
+    <div class="row">
+      <figure><figcaption>图片资产 · 立牌</figcaption><img src="mood-beast-sunny/image/mood-beast-sunny-card.svg"/></figure>
+      <figure><figcaption>涂色规划 · 分件配色</figcaption><img src="mood-beast-sunny/paint/mood-beast-sunny-parts.svg"/></figure>
+      <figure><figcaption>灰模打印 · 床排版</figcaption><img src="mood-beast-sunny/print/mood-beast-sunny-bed.svg"/></figure>
+    </div>
+    <table>
+      <tr><th>阶段</th><th>产物</th><th>关键指标</th></tr>
+      <tr><td>S1 简报</td><td><a href="mood-beast-sunny/brief/mood-beast-sunny.md">mood-beast-sunny.md</a></td><td>文生图提示词已生成</td></tr>
+      <tr><td>S2 图片</td><td>mood-beast-sunny/image/mood-beast-sunny-prompt.txt</td><td>热梗已自有化</td></tr>
+      <tr><td>S3 模型</td><td>mood-beast-sunny/model/mood-beast-sunny-whole.stl</td><td>整件+5分件 STL，高度80mm</td></tr>
+      <tr><td>S4 涂色</td><td>mood-beast-sunny/paint/mood-beast-sunny-paintplan.csv</td><td>涂装工时 27min/只</td></tr>
+      <tr><td>S5 打印</td><td>mood-beast-sunny/print/mood-beast-sunny-printplan.json</td><td>墙钟打印 43.2min + 后处理 20min</td></tr>
+    </table>
+  </section>
+</body></html>
