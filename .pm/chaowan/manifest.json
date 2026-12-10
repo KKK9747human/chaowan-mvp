@@ -1,0 +1,43 @@
+{
+  "generatedBy": "PM",
+  "format": "pm-audit/remote",
+  "version": 1,
+  "project": "chaowan",
+  "admin": "KKK9747human",
+  "publishedBy": "KKK9747human",
+  "hash": "sha256:0658d451f5c5d3445adf2a64c2bdb678d1ceecd010d76490730fb1bb617d8ccd",
+  "asOf": "2026-12-10T13:00:18.534Z",
+  "bundle": {
+    "format": "gzip-base64-parts",
+    "parts": [
+      "bundle.parts/00.b64"
+    ],
+    "sha256": "5d1ebe68e744cfd271c4b424d9f2370ee9048a821d0aa23ca93ee025858d1c6b",
+    "bytes": 3363
+  },
+  "updatedAt": "2026-12-10T13:01:22.633Z",
+  "files": {
+    ".pm/chaowan/bundle.parts/00.b64": "sha256:db0d3a68c60254355f223bbdc0586021e0d89b053bd96db2092b6f0ca211a23b",
+    ".pm/chaowan/README.md": "sha256:574c34d5abc92d4de4e28fa6c1c81140841b52150ab79b11b84cf8b24d99a211",
+    ".pm/chaowan/AGENT.md": "sha256:b6f826db4b6f354e9efa448f20782172e7188650f66c8443bdd10bed33c89508",
+    ".pm/chaowan/agent/index.json": "sha256:82443fb5237225adf9cd632482db870225a344300d394ac044f35a158c130525",
+    ".pm/chaowan/trail.md": "sha256:e8b70eac21936de52075170ce633ad367297dfb5a28a614385cb0254912aed56",
+    ".pm/chaowan/agent/tasks/P0a.md": "sha256:39d6c698616cee932cbc37993db28bc01d6459f00105aafae7e4104c585ca443",
+    ".pm/chaowan/agent/tasks/P0b.md": "sha256:0c91fe70e540cd61015837fb747568ec6b3113570a7238e937711e22842802e1",
+    ".pm/chaowan/agent/tasks/P1a.md": "sha256:9a21d690c5a2240a8e31ee72d3af674059646a465a652f5695e3f164896f90e7",
+    ".pm/chaowan/agent/tasks/P1b.md": "sha256:511ed9d2174859eaed1676cd98389cfc72a9da843a13c73f85341f46daa6c0b0",
+    ".pm/chaowan/agent/tasks/P1c.md": "sha256:f6e680893774073414e66ed19c82870b2e214575028890153cb03da5b59c1dd0",
+    ".pm/chaowan/agent/tasks/P2a.md": "sha256:99847fedd1be02bbe4ba3744839954223b628077e62d8a2247a46c19be2b0fdd",
+    ".pm/chaowan/agent/tasks/P2b.md": "sha256:4b7e77fdba225cec82159f1e95c3676151aaba346dfc7e7ed9fac4f336f6dc2a",
+    ".pm/chaowan/agent/tasks/P3a.md": "sha256:99ea15bdc42e1e7e2fbef4f69ca75ac5d9bc3e9aa39268d1a55815d1b2aff352",
+    ".pm/chaowan/agent/tasks/P4a.md": "sha256:4dfd1e57867a97e68f85c4a65a630e230d6fa6c11ff60680b6293a06a76e560b",
+    ".pm/chaowan/agent/tasks/P5a.md": "sha256:f521262b1186a1c10343e522ceaf00c8d8a02d9479a4f263fca8f9e47e24169f",
+    ".pm/chaowan/agent/tasks/P5b.md": "sha256:98baac7e50c2bf2915da784c5865a698b99ee71de3bc596911e88587f9ea3ba4",
+    ".pm/chaowan/agent/tasks/P6a.md": "sha256:1da5ab1791b1e823fb452a9d0dcce3a7a07b036f9581befe5f8aa10713227742",
+    ".pm/chaowan/agent/tasks/P6b.md": "sha256:7f79ed92e776d69bbb4988a7df481980877d3b83c2a667707a1e0fcdee210c86",
+    ".pm/chaowan/agent/tasks/D1.md": "sha256:43d442bb4a8312ec4a78ff5b922e11c7dfa457396814fe561e1cfe266cf62f0c",
+    ".pm/chaowan/agent/tasks/D2.md": "sha256:8ad12c3965eed5e700604307633bc192e66154164c68a88cf57f7b92e1502a98",
+    ".pm/chaowan/agent/tasks/E1.md": "sha256:571ca9fedab1fda1d1e9e3d660785bbb0405ddb985ab2033507ebc639faf20fe",
+    ".pm/chaowan/agent/tasks/E2.md": "sha256:42ff82bb85ae92ff13a2870103e7101cd569f4951c9ca2805d00b3ed39f5e3f7"
+  }
+}

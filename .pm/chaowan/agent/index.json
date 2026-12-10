@@ -1,0 +1,674 @@
+{
+  "generatedBy": "PM",
+  "format": "pm-audit/agent",
+  "version": 1,
+  "project": {
+    "id": "chaowan",
+    "name": "方案一·AI建模光固化手涂潮玩",
+    "repo": "KKK9747human/chaowan-mvp",
+    "defaultBranch": "main",
+    "planSource": "E:/code/chaowan-mvp/docs（方案一六主线细化，2026-12-10）"
+  },
+  "asOf": "2026-12-10T13:00:18.534Z",
+  "hash": "sha256:0658d451f5c5d3445adf2a64c2bdb678d1ceecd010d76490730fb1bb617d8ccd",
+  "identity": null,
+  "stats": {
+    "nodes": 17,
+    "done": 0,
+    "active": 0,
+    "stale": 0,
+    "blocked": 13,
+    "ready": 4,
+    "withIssues": 0,
+    "issueCoverage": 0,
+    "branchCoverage": 0,
+    "openPrs": 0,
+    "mergedPrs": 0,
+    "remotePushedAt": "2026-12-10T13:00:06Z"
+  },
+  "criticalPath": {
+    "len": 15,
+    "path": [
+      "P0a",
+      "P2a",
+      "P2b",
+      "P3a",
+      "P4a",
+      "P6a",
+      "P6b"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "P0a",
+      "title": "合规护栏：角色来源与IP可商用审查",
+      "owner": "A",
+      "ownerName": "技术组(建模+脚本)",
+      "state": "ready",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": true,
+      "downstream": 8,
+      "deps": [],
+      "blockedBy": [],
+      "acceptance": "首发角色来源均为原创/已授权/CC0，红黄绿清单落地，上架前自检 checklist 可用",
+      "files": [
+        "docs/01-合规与版权.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "从验收标准开始：首发角色来源均为原创/已授权/CC0，红黄绿清单落地，上架前自检 checklist 可用",
+        "先从这些文件入手：docs/01-合规与版权.md。",
+        "开分支 task/P0a，首个提交标题带 [P0a]。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P0a.md"
+    },
+    {
+      "id": "P0b",
+      "title": "合规护栏：平台规则与收款合规",
+      "owner": "C",
+      "ownerName": "运营组(内容+销售)",
+      "state": "ready",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 5,
+      "deps": [],
+      "blockedBy": [],
+      "acceptance": "目标平台 IP/禁售规则核对完；学生可用的收款方式确定",
+      "files": [
+        "docs/01-合规与版权.md",
+        "docs/04-运营与交付.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "从验收标准开始：目标平台 IP/禁售规则核对完；学生可用的收款方式确定",
+        "先从这些文件入手：docs/01-合规与版权.md、docs/04-运营与交付.md。",
+        "开分支 task/P0b，首个提交标题带 [P0b]。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P0b.md"
+    },
+    {
+      "id": "P1a",
+      "title": "产品定义：比例/风格/SKU/卖点",
+      "owner": "B",
+      "ownerName": "美术组(涂装+设计)",
+      "state": "ready",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 3,
+      "deps": [],
+      "blockedBy": [],
+      "acceptance": "主规格(8cm)与首发3款SKU定稿，含LED溢价款",
+      "files": [
+        "docs/02-产品与成本.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "从验收标准开始：主规格(8cm)与首发3款SKU定稿，含LED溢价款",
+        "先从这些文件入手：docs/02-产品与成本.md。",
+        "开分支 task/P1a，首个提交标题带 [P1a]。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P1a.md"
+    },
+    {
+      "id": "P1b",
+      "title": "成本核算与定价：物料表+回本模型",
+      "owner": "A",
+      "ownerName": "技术组(建模+脚本)",
+      "state": "blocked",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 1,
+      "deps": [
+        "P1a"
+      ],
+      "blockedBy": [
+        "P1a"
+      ],
+      "acceptance": "单只经济账为正，2000元档回本只数与盈亏平衡点算清",
+      "files": [
+        "docs/02-产品与成本.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P1a 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P1b.md"
+    },
+    {
+      "id": "P1c",
+      "title": "MVP立假设与首周行动清单",
+      "owner": "A",
+      "ownerName": "技术组(建模+脚本)",
+      "state": "blocked",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 0,
+      "deps": [
+        "P1a"
+      ],
+      "blockedBy": [
+        "P1a"
+      ],
+      "acceptance": "三假设(有人要/做得出/赚得到)+Go/Pivot/Stop判定表定稿",
+      "files": [
+        "docs/06-MVP与验证.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P1a 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P1c.md"
+    },
+    {
+      "id": "P2a",
+      "title": "建模管线：商业工具出模+工程化处理链",
+      "owner": "A",
+      "ownerName": "技术组(建模+脚本)",
+      "state": "blocked",
+      "est": "M",
+      "days": 3,
+      "daysIdle": null,
+      "onCriticalPath": true,
+      "downstream": 7,
+      "deps": [
+        "P0a"
+      ],
+      "blockedBy": [
+        "P0a"
+      ],
+      "acceptance": "跑通文/图→网格→修复/抽壳/打孔→可打印件的完整链路",
+      "files": [
+        "docs/03-建模与后处理.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P0a 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P2a.md"
+    },
+    {
+      "id": "P2b",
+      "title": "后处理脚本骨架(修件/抽壳/排版)",
+      "owner": "A",
+      "ownerName": "技术组(建模+脚本)",
+      "state": "blocked",
+      "est": "M",
+      "days": 3,
+      "daysIdle": null,
+      "onCriticalPath": true,
+      "downstream": 6,
+      "deps": [
+        "P2a"
+      ],
+      "blockedBy": [
+        "P2a"
+      ],
+      "acceptance": "脚本接口与流程可用，能处理真实网格样本",
+      "files": [
+        "scripts/postprocess/README.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P2a 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P2b.md"
+    },
+    {
+      "id": "P3a",
+      "title": "打印打样：光固化+后处理SOP",
+      "owner": "B",
+      "ownerName": "美术组(涂装+设计)",
+      "state": "blocked",
+      "est": "M",
+      "days": 3,
+      "daysIdle": null,
+      "onCriticalPath": true,
+      "downstream": 5,
+      "deps": [
+        "P2b"
+      ],
+      "blockedBy": [
+        "P2b"
+      ],
+      "acceptance": "产出≥3只合格样品，记录工时/良率，后处理工时≤20min/只",
+      "files": [
+        "docs/03-建模与后处理.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P2b 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P3a.md"
+    },
+    {
+      "id": "P4a",
+      "title": "手涂打样：粗犷风分色+点睛",
+      "owner": "B",
+      "ownerName": "美术组(涂装+设计)",
+      "state": "blocked",
+      "est": "M",
+      "days": 3,
+      "daysIdle": null,
+      "onCriticalPath": true,
+      "downstream": 4,
+      "deps": [
+        "P3a"
+      ],
+      "blockedBy": [
+        "P3a"
+      ],
+      "acceptance": "单只手涂≤30min，瑕疵率可控，拍出成品图",
+      "files": [
+        "docs/03-建模与后处理.md",
+        "docs/02-产品与成本.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P3a 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P4a.md"
+    },
+    {
+      "id": "P5a",
+      "title": "渠道冷启动：内容+私域+预售机制",
+      "owner": "C",
+      "ownerName": "运营组(内容+销售)",
+      "state": "blocked",
+      "est": "M",
+      "days": 3,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 4,
+      "deps": [
+        "P0b"
+      ],
+      "blockedBy": [
+        "P0b"
+      ],
+      "acceptance": "小红书/微信闭环跑通，48h限量机制与防超卖闸落地",
+      "files": [
+        "docs/04-运营与交付.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P0b 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P5a.md"
+    },
+    {
+      "id": "P5b",
+      "title": "包装物流与售后口径",
+      "owner": "C",
+      "ownerName": "运营组(内容+销售)",
+      "state": "blocked",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 3,
+      "deps": [
+        "P5a"
+      ],
+      "blockedBy": [
+        "P5a"
+      ],
+      "acceptance": "三层防撞包装方案+成本+7天发货承诺+退换边界定稿",
+      "files": [
+        "docs/04-运营与交付.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P5a 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P5b.md"
+    },
+    {
+      "id": "P6a",
+      "title": "首期限量预售(48h)",
+      "owner": "C",
+      "ownerName": "运营组(内容+销售)",
+      "state": "blocked",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": true,
+      "downstream": 2,
+      "deps": [
+        "P4a",
+        "P5b"
+      ],
+      "blockedBy": [
+        "P4a",
+        "P5b"
+      ],
+      "acceptance": "真实收到付款，不超周产能上限",
+      "files": [
+        "docs/04-运营与交付.md",
+        "docs/06-MVP与验证.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P4a、P5b 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P6a.md"
+    },
+    {
+      "id": "P6b",
+      "title": "交付与复购沉淀",
+      "owner": "C",
+      "ownerName": "运营组(内容+销售)",
+      "state": "blocked",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": true,
+      "downstream": 0,
+      "deps": [
+        "P6a"
+      ],
+      "blockedBy": [
+        "P6a"
+      ],
+      "acceptance": "交付准时率达标，私域沉淀，记录复购/转介",
+      "files": [
+        "docs/04-运营与交付.md",
+        "docs/06-MVP与验证.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P6a 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/P6b.md"
+    },
+    {
+      "id": "D1",
+      "title": "决策点D1：首只经济账(继续/调整)",
+      "owner": "A",
+      "ownerName": "技术组(建模+脚本)",
+      "state": "blocked",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 0,
+      "deps": [
+        "P1b",
+        "P4a"
+      ],
+      "blockedBy": [
+        "P1b",
+        "P4a"
+      ],
+      "acceptance": "毛利覆盖时间则进P5，否则调比例/风格/SKU",
+      "files": [
+        "docs/06-MVP与验证.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P1b、P4a 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/D1.md"
+    },
+    {
+      "id": "D2",
+      "title": "决策点D2：真实首单验证",
+      "owner": "A",
+      "ownerName": "技术组(建模+脚本)",
+      "state": "blocked",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 0,
+      "deps": [
+        "P6a"
+      ],
+      "blockedBy": [
+        "P6a"
+      ],
+      "acceptance": "有真实付款→D3；无人买→回P1选题或Pivot渠道",
+      "files": [
+        "docs/06-MVP与验证.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 P6a 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/D2.md"
+    },
+    {
+      "id": "E1",
+      "title": "大创申报书+导师对接",
+      "owner": "A",
+      "ownerName": "技术组(建模+脚本)",
+      "state": "ready",
+      "est": "M",
+      "days": 3,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 1,
+      "deps": [],
+      "blockedBy": [],
+      "acceptance": "自荐邮件发出(陈庆光/高发荣优先)，申报书骨架过导师",
+      "files": [
+        "docs/05-大创与团队.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "从验收标准开始：自荐邮件发出(陈庆光/高发荣优先)，申报书骨架过导师",
+        "先从这些文件入手：docs/05-大创与团队.md。",
+        "开分支 task/E1，首个提交标题带 [E1]。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/E1.md"
+    },
+    {
+      "id": "E2",
+      "title": "校内资源与经费通路",
+      "owner": "A",
+      "ownerName": "技术组(建模+脚本)",
+      "state": "blocked",
+      "est": "S",
+      "days": 1,
+      "daysIdle": null,
+      "onCriticalPath": false,
+      "downstream": 0,
+      "deps": [
+        "E1"
+      ],
+      "blockedBy": [
+        "E1"
+      ],
+      "acceptance": "打印机/实验室可用性确认，大创报销与政府资助口径清楚",
+      "files": [
+        "docs/05-大创与团队.md"
+      ],
+      "verify": null,
+      "env": null,
+      "runtimeDeps": null,
+      "evidence": {
+        "issues": [],
+        "prs": [],
+        "branch": null,
+        "commits": []
+      },
+      "forYou": false,
+      "next": [
+        "先等 E1 完成；在此之前不要动本节点，避免返工。",
+        "依赖合入后，从「验收标准」第一条重新评估是否还需要全做。"
+      ],
+      "markdownPath": ".pm/chaowan/agent/tasks/E2.md"
+    }
+  ],
+  "rules": [
+    "开工前先读 .pm/chaowan/AGENT.md，核对 manifest hash 后再动手。",
+    "只依据本文件与节点证据执行，不要自行扩大任务范围。",
+    "改完一个节点，用 task/<id> 分支或 [<id>] 提交标题把证据挂回去。",
+    "遇到依赖未完成时停手，先报告阻塞，不要绕开。"
+  ]
+}
